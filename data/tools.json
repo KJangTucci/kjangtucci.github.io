@@ -13,9 +13,50 @@
     "updated": "First published July 2023 · Updated February 2026",
     "url": "https://ncaproject.github.io/MGRIToolkit/",
     "urlLabel": "Open the MGRI Toolkit",
-    "tags": ["Social network analysis", "Survey design", "Qualtrics", "R"],
+    "tags": [
+      "Social network analysis",
+      "Survey design",
+      "Qualtrics",
+      "R"
+    ],
     "project": "mgri",
-    "publications": ["mgri-toolkit", "mgri-support-networks", "sage-mgri-video"],
-    "workshops": ["mgri-qualtrics"]
+    "publications": [
+      "mgri-toolkit",
+      "mgri-support-networks",
+      "sage-mgri-video"
+    ],
+    "workshops": [
+      "mgri-qualtrics"
+    ]
+  },
+  {
+    "id": "ccw-profiler",
+    "title": "CCW Profiler",
+    "subtitle": "Community Cultural Wealth Profile: a strengths-based reflection tool for college students",
+    "type": "Interactive reflection tool",
+    "summary": "A free, interactive self-assessment from the Networks and Cultural Assets Project that helps college students recognize and build on the forms of community cultural wealth they bring to higher education.",
+    "features": [
+      "27 short statements, each answered on a six-point scale from “Not at all like me” to “Exactly like me”",
+      "An instant profile of your top strengths across forms of community cultural wealth, such as aspirational, familial, and navigational, with a strengths snapshot map",
+      "Reflection prompts for connecting those strengths to current academic challenges and goals",
+      "Private by design: results are calculated in your browser, and responses are not saved or sent anywhere"
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "url": "https://ncaproject.github.io/ccw-profiler/",
+    "urlLabel": "Open the CCW Profiler",
+    "tags": [
+      "Community cultural wealth",
+      "Asset-based approaches",
+      "Student reflection"
+    ],
+    "project": "networks-assets",
+    "publications": [
+      "community-cultural-wealth",
+      "sage-scale-video"
+    ],
+    "workshops": [
+      "map-network",
+      "asset-based-career"
+    ]
   }
 ]

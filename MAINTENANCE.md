@@ -81,7 +81,7 @@ Duplicate a record in `data/projects.json`. Its `publications` array contains ex
 
 ### Linked organization names
 
-`orgLinks` near the top of `build.mjs` maps names (Strada Education Foundation, Networks and Cultural Assets Project, College Internship Study, Educational Policy Studies) to their websites. The first mention of each in running text (biography, affiliations, project periods and overviews, course institutions, workshop venues, update summaries) becomes a link; titles and citations are left as written. Add a pair there to link another name.
+`orgLinks` near the top of `build.mjs` maps names (Strada Education Foundation, Networks and Cultural Assets Project, College Internship Study, Educational Policy Studies) to their websites. The first mention of each in running text (biography, affiliations, project periods and overviews, tool summaries, course institutions, workshop venues, update summaries) becomes a link; titles and citations are left as written. Add a pair there to link another name.
 
 ### Links to other websites
 
@@ -89,7 +89,7 @@ The build adds `target="_blank" rel="noopener noreferrer"` and a screen-reader n
 
 ### Add a tool
 
-Append a record to `data/tools.json`; each one becomes a section on the Tools page (`tools.html`), in array order. Fields: `id`, `title`, `type` (e.g. Research methods handbook), `summary`, and optionally `subtitle`, `features` (bullet list), `updated`, `url` with `urlLabel`, `tags`, `project` (a project ID), `publications` (publication IDs), and `workshops` (workshop IDs). The build stops with an error if an ID does not exist.
+Append a record to `data/tools.json`; each one becomes a section on the Tools page (`tools.html`), in array order. Fields: `id`, `title`, `type` (e.g. Research methods handbook), `summary`, and optionally `subtitle`, `features` (bullet list), `updated`, `license`, `url` with `urlLabel`, `tags`, `project` (a project ID), `publications` (publication IDs), and `workshops` (workshop IDs). The build stops with an error if an ID does not exist.
 
 ### Add an announcement or article
 

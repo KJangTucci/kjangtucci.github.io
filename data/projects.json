@@ -1,0 +1,156 @@
+[
+  {
+    "id": "strada-wbl",
+    "title": "Work-based learning at Strada Education Foundation",
+    "category": "Work-based learning",
+    "period": "Strada Education Foundation (2026–Present)",
+    "summary": "Research on expanding access to high-quality work-based learning, beginning with what employers value and what would help them scale it.",
+    "details": [
+      "As Director of Research, Work-Based Learning at Strada Education Foundation, I lead research on how work-based learning can connect education to good jobs and expand equitable access to opportunity.",
+      "Our first report draws on a survey of executives and senior leaders responsible for entry-level hiring to examine how employers value college students’ work-based learning and what stands in the way of expanding it."
+    ],
+    "methods": [
+      "Survey research"
+    ],
+    "publications": [
+      "employer-views"
+    ],
+    "current": true,
+    "url": "https://www.strada.org/",
+    "urlLabel": "Visit Strada Education Foundation"
+  },
+  {
+    "id": "job-market",
+    "title": "Navigating the job market in the AI era",
+    "category": "Career development",
+    "period": "Dissertation research (2025–Present)",
+    "summary": "How graduating computer science students learn to present themselves as hireable in an AI-mediated labor market.",
+    "details": [
+      "Examines job search and self-presentation at the intersection of higher education, career learning, and changing hiring technologies.",
+      "The dissertation is titled Learning to Look “Hireable”: Computer Science Students and Self-Presentation in AI-Mediated Job Search."
+    ],
+    "methods": [
+      "Mixed methods",
+      "Survey research",
+      "Computational text analysis"
+    ],
+    "publications": [
+      "employability-review"
+    ],
+    "relatedNote": "Related writing",
+    "current": true,
+    "workshops": [
+      "ai-educators"
+    ]
+  },
+  {
+    "id": "internships",
+    "title": "College internships and equitable work-based learning",
+    "category": "Work-based learning",
+    "period": "College Internship Study (UW–Madison, 2021–2024)",
+    "summary": "Investigating internship access, compensation, workplace experiences, and longer-term outcomes.",
+    "details": [
+      "Research connected to the College Internship Study at the Center for Research on College-Workforce Transitions, University of Wisconsin–Madison.",
+      "My related publications examine predictors of unpaid internships, interns’ experiences of workplace injustice, and the learning opportunities offered by work-based experiences."
+    ],
+    "methods": [
+      "Survey research",
+      "Quantitative research",
+      "Qualitative research"
+    ],
+    "publications": [
+      "wbl-editorial",
+      "summer-internship-opinion",
+      "injustice-at-work",
+      "gatekeeping-at-work",
+      "longitudinal-internships",
+      "internships-learn"
+    ],
+    "current": false
+  },
+  {
+    "id": "networks-assets",
+    "title": "Networks and cultural assets in higher education",
+    "category": "Equity and opportunity",
+    "period": "The Networks and Cultural Assets Project (UW–Madison, 2021–Present)",
+    "summary": "Measuring student strengths, support networks, and cultural assets in college and STEM pathways.",
+    "details": [
+      "Research connected to the Networks and Cultural Assets Project and Measuring Social and Cultural Capital Among College Students of Color.",
+      "The project brings asset-based perspectives into higher education research and develops tools for studying support networks and cultural wealth."
+    ],
+    "methods": [
+      "Social network analysis",
+      "Scale development",
+      "Mixed methods"
+    ],
+    "publications": [
+      "academic-cultural-wealth",
+      "community-cultural-wealth",
+      "science-identity",
+      "nca-whitewater",
+      "nca-methods",
+      "sociogram-interviews"
+    ],
+    "current": true,
+    "url": "https://ncaproject.dcs.wisc.edu/",
+    "urlLabel": "Visit the NCA Project website",
+    "team": [
+      "Principal Investigator: Nidia Bañuelos, Ph.D., Division of Continuing Studies, UW–Madison",
+      "Co-Principal Investigator: Ross Benbow, Ph.D., Wisconsin Center for Education Research",
+      "My role: Project Assistant"
+    ],
+    "workshops": [
+      "mgri-qualtrics",
+      "map-network",
+      "asset-based-career"
+    ]
+  },
+  {
+    "id": "mgri",
+    "title": "Social network survey methods and tools",
+    "category": "Research methods",
+    "period": "2022–2025",
+    "summary": "Practical resources for implementing Multiple Generator Random Interpreters (MGRIs) in online surveys.",
+    "details": [
+      "A methods handbook, research briefs, workshops, and video resources for implementing MGRI to examine social support networks.",
+      "The publicly available toolkit offers a step-by-step guide for researchers."
+    ],
+    "methods": [
+      "Survey design",
+      "Social network analysis"
+    ],
+    "publications": [
+      "mgri-toolkit",
+      "mgri-support-networks",
+      "sage-mgri-video"
+    ],
+    "url": "https://ncaproject.github.io/MGRIToolkit/",
+    "urlLabel": "Visit public toolkit",
+    "workshops": [
+      "mgri-qualtrics"
+    ]
+  },
+  {
+    "id": "workplace-learning",
+    "title": "Workplace learning and career development",
+    "category": "Workplace learning",
+    "period": "2018–2021",
+    "summary": "Research on adult learning, developmental networks, work transitions, and international mobility.",
+    "details": [
+      "Research from my work at Yonsei University on entrepreneurial learning, independent instructors, migrant workers, and human resource development."
+    ],
+    "methods": [
+      "Qualitative research",
+      "Network analysis",
+      "Literature review"
+    ],
+    "publications": [
+      "developmental-networks",
+      "deskilling-refugees",
+      "return-migrants",
+      "expatriate-adjustment",
+      "entrepreneurial-review",
+      "hrd-and-ai"
+    ]
+  }
+]

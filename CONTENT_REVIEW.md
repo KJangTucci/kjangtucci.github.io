@@ -1,0 +1,19 @@
+# Review before making the website public
+
+The site is written to go live in January 2027, when the Strada role begins. It is a personal website, not an official institutional site.
+
+- **Name:** Jin Jang-Tucci is the display name; Kyoungjin Jang-Tucci appears on the homepage and detailed profile. Original publication author names (including K. Jang) remain as cited.
+- **Role:** Director of Research, Work-Based Learning at Strada Education Foundation, shown as 2027–present. Ph.D. expected May 2027 follows the CV; update it after you graduate.
+- **No CV or detailed profile:** There is no downloadable CV and no CV-style page. The About page has the biography, research expertise, and service & leadership only.
+- **Publications (audited December 2026):** 36 records. Updated from publisher and Crossref records: the Strada report *Employer Views on Work-Based Learning* (published October 28, 2026, with link), the *Change* editorial (58(6), 2–7, DOI added), and the EEPA Academic Cultural Wealth article (now 48(4), 1437–1476). Open-access SocArXiv copies were linked for four CCWT reports, and the CCWT PDF for the longitudinal internship report. The JCSD sociogram research brief is still listed as in press: no published version was found. Unpublished preprints and revise-and-resubmit manuscripts are not listed.
+- **Author names (confirmed December 2026):** Full names are shown on publication cards and detail pages and used in BibTeX; APA citations keep initials. Your 2018–2021 work shows Kyoungjin Jang, as published. First names are still unknown for Yoo, B. and Lee, J. (youth policy report) and Koo, Y., Park, J., Cho, H., Lim, S., and Ahn, H. (LiFE policy report), so they appear as initials. Fischer (not Fisher) corrected on the employability review, which now links to its CCWT page.
+- **Homepage publications:** Shows the four most recent published records automatically (by year and date).
+- **Projects:** Current, in this order: Work-based learning at Strada Education Foundation (2026–Present; the Strada report), Navigating the job market in the AI era (dissertation; AI workshop), and Networks and cultural assets (NCA Project website, PI Nidia Bañuelos and Co-PI Ross Benbow from the NCA site, and the MGRI and asset-based workshops). Earlier: the College Internship Study (2021–2024; all other internship publications), social network survey methods, and workplace learning. The Strada project shows 2026–Present by choice; the role announcement is dated January 2027, when the site launches.
+- **Tools page:** New page in the main navigation, driven by `data/tools.json`. First entry: the MGRI Toolkit (described from the toolkit site, linked out; related project, publications, and workshop). Please review the wording.
+- **Abstracts and source links:** No abstracts were invented. Some older records still have no source link.
+- **Teaching and speaking:** 7 courses, 4 workshop series with 10 sessions, and 24 presentation, panel, or symposium records, from the CV.
+- **Updates:** 17 entries, led by the January 2027 Strada role announcement.
+- **Email protection:** The email address appears only on the contact page. It is stored in `data/profile.json` as separate `user` and `domain` parts, the built HTML holds it reversed, and `site.js` assembles the link in the browser (visitors without JavaScript see a spelled-out "[at] … [dot]" version). `npm test` fails if any built page contains a plain address or `mailto:`.
+- **Personal touches (please review the wording):** homepage greeting and pronunciation (kyung-jin jahng-too-chee), and one personal paragraph at the end of the About biography (`personal` in `data/profile.json`).
+- **Profile links:** LinkedIn, Google Scholar, ORCID (0000-0002-4216-7074, from Crossref), and the Strada email. GitHub shows only once you add a URL.
+- **Domain:** No custom domain is assumed; GitHub Actions supplies the deployment URL.

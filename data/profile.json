@@ -1,0 +1,78 @@
+{
+  "name": "Jin Jang-Tucci",
+  "fullName": "Kyoungjin Jang-Tucci",
+  "tagline": "Education, work, and opportunity",
+  "intro": "I study how education and work systems shape people's opportunities to learn, work, and build meaningful careers.",
+  "greeting": "Hi, I’m Jin.",
+  "pronunciation": "kyung-jin jahng-too-chee",
+  "bio": [
+    "I am Director of Research, Work-Based Learning at Strada Education Foundation, where I lead research on how work-based learning can connect education to good jobs and expand equitable access to opportunity.",
+    "My research examines the transition from education to work, with particular attention to internships and other forms of work-based learning, career development, and the ways educational institutions and employers can open pathways to meaningful careers.",
+    "I bring quantitative, mixed-methods, and qualitative approaches to questions about education and work, including survey research, social network analysis, computational text analysis, and program evaluation. I am especially interested in translating research into useful evidence for educators, policymakers, and employers.",
+    "I am completing my Ph.D. in Educational Policy Studies at the University of Wisconsin–Madison, where I contributed to the College Internship Study and the Networks and Cultural Assets Project at the Center for Research on College-Workforce Transitions."
+  ],
+  "personal": "Studying social work in South Korea, teaching English in Mexico, and supporting international development research showed me how much education and work shape the choices people have, and how unevenly those opportunities are shared. Today I live in the United States with my husband and our two cats. Most people call me Jin; my full name, Kyoungjin Jang-Tucci, is pronounced kyung-jin jahng-too-chee.",
+  "role": "Director of Research, Work-Based Learning · Strada Education Foundation",
+  "secondaryRole": "Ph.D. Candidate, Educational Policy Studies · University of Wisconsin–Madison",
+  "interests": [
+    {
+      "title": "Education-to-work pathways",
+      "text": "Career development, work-based learning, job search, and the transition into the world of work."
+    },
+    {
+      "title": "Equity and opportunity",
+      "text": "Access to paid internships, leveraging and fostering students’ social and cultural capital."
+    },
+    {
+      "title": "Work, learning, and technology",
+      "text": "Workplace learning, AI-mediated hiring, and changing expectations of postsecondary education."
+    },
+    {
+      "title": "Research methods",
+      "text": "Survey research, social network analysis, mixed methods, computational text analysis, and evaluation."
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kyoungjin-jang-tucci/"
+    },
+    {
+      "label": "Email",
+      "user": "jin.jang.tucci",
+      "domain": "strada.org"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=LY_sMpIAAAAJ&hl=en"
+    },
+    {
+      "label": "GitHub",
+      "url": ""
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-4216-7074"
+    }
+  ],
+  "headshot": "assets/images/headshot.webp",
+  "photo": "assets/images/alaska-2025.jpg",
+  "photoAlt": "Jin Jang-Tucci smiling in a rain jacket on a boat in Alaska, with forested shoreline behind",
+  "photoCaption": "Alaska, June 2025",
+  "siteUrl": "",
+  "methods": [
+    "Survey research",
+    "Quantitative and mixed methods",
+    "Social network analysis",
+    "Computational text analysis",
+    "Qualitative research",
+    "Program evaluation"
+  ],
+  "service": [
+    "Founding Member, AERA Networks in Education SIG (2025–present)",
+    "Graduate Student Representative, AERA Division I: Education in the Professions (2025–present)",
+    "Communications Director, Korean American Educational Researchers Association (2024–present)",
+    "Graduate Fellow, Scholar Strategy Network (2026)",
+    "Member, AI in Career Services Advisory Group, University of Wisconsin–Madison (2024–2026)"
+  ]
+}

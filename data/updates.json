@@ -1,0 +1,131 @@
+[
+  {
+    "id": "strada-role",
+    "date": "2027-01",
+    "type": "Professional news",
+    "title": "Starting a new role at Strada Education Foundation",
+    "summary": "I’m beginning my work as Director of Research, Work-Based Learning at Strada Education Foundation, building on my research on internships and equitable work-based learning."
+  },
+  {
+    "id": "wbl-editorial",
+    "date": "2026-11",
+    "type": "Publication",
+    "title": "Work-based learning: Promise, practice, and open questions",
+    "summary": "An editorial with Matthew T. Hora in Change: The Magazine of Higher Learning.",
+    "publication": "wbl-editorial"
+  },
+  {
+    "id": "employer-views",
+    "date": "2026-10-28",
+    "type": "Publication",
+    "title": "Employer views on work-based learning",
+    "summary": "A Strada Education Foundation report on what employers value in work-based learning and what would help them scale it.",
+    "publication": "employer-views"
+  },
+  {
+    "id": "summer-internships",
+    "date": "2026-07-31",
+    "type": "Writing",
+    "title": "What are your students learning in their summer internship?",
+    "summary": "Commentary on student learning during internships, published in Inside Higher Ed.",
+    "publication": "summer-internship-opinion"
+  },
+  {
+    "id": "injustice",
+    "date": "2026",
+    "type": "Publication",
+    "title": "Making sense of injustice at work",
+    "summary": "Research on college interns’ struggles to name and navigate unjust workplace practices, published in Teachers College Record.",
+    "publication": "injustice-at-work"
+  },
+  {
+    "id": "acw-scale",
+    "date": "2026",
+    "type": "Publication",
+    "title": "Recognizing student strengths through critical quantitative methods",
+    "summary": "The development and validation of the Academic Cultural Wealth scale.",
+    "publication": "academic-cultural-wealth"
+  },
+  {
+    "id": "as-he",
+    "date": "2025-11",
+    "type": "Presentation",
+    "title": "Supporting college students’ job search amid uncertainties",
+    "summary": "Organized and moderated a symposium at ASHE’s 50th Annual Conference in Denver, Colorado."
+  },
+  {
+    "id": "sage-scale",
+    "date": "2025",
+    "type": "Media",
+    "title": "Sage Research Methods video case study on community cultural wealth",
+    "summary": "A video case study on developing a scale to measure college students’ community cultural wealth.",
+    "publication": "sage-scale-video"
+  },
+  {
+    "id": "gatekeeping",
+    "date": "2025",
+    "type": "Publication",
+    "title": "Gatekeeping at work",
+    "summary": "A study of student, institutional, and employer characteristics associated with unpaid internships.",
+    "publication": "gatekeeping-at-work"
+  },
+  {
+    "id": "sage-mgri",
+    "date": "2024",
+    "type": "Media",
+    "title": "Sage Research Methods video on MGRI",
+    "summary": "A video case study on using the Multiple Generator and Random Interpreter in mixed-methods research.",
+    "publication": "sage-mgri-video"
+  },
+  {
+    "id": "toolkit",
+    "date": "2023",
+    "type": "Project",
+    "title": "MGRI Toolkit",
+    "summary": "A step-by-step guide for implementing the Multiple Generator Random Interpreter in online surveys.",
+    "publication": "mgri-toolkit"
+  },
+  {
+    "id": "conversation",
+    "date": "2023-09-25",
+    "type": "Writing",
+    "title": "How to create a college internship where students actually learn",
+    "summary": "Commentary in The Conversation on how to design internship experiences that foster learning.",
+    "publication": "internships-learn"
+  },
+  {
+    "id": "media-lifeguards",
+    "date": "2024-04-26",
+    "type": "Media",
+    "title": "City of Madison hiring lifeguards amid continuing shortage",
+    "summary": "Media mention in WKOW 27 News."
+  },
+  {
+    "id": "media-layoffs",
+    "date": "2024-04-23",
+    "type": "Media",
+    "title": "Tech layoffs constrict job market for recent grads, but value of UW degree remains high, experts say",
+    "summary": "Media mention in The Badger Herald."
+  },
+  {
+    "id": "media-ihe",
+    "date": "2024-02-08",
+    "type": "Media",
+    "title": "UW professor examines results of Inside Higher Ed study, provides insights",
+    "summary": "Media mention in The Badger Herald."
+  },
+  {
+    "id": "media-paid-internships",
+    "date": "2023-05-04",
+    "type": "Media",
+    "title": "New grants to provide more paid internships for UW System students",
+    "summary": "Media mention in The Badger Herald."
+  },
+  {
+    "id": "media-ashe",
+    "date": "2022-11-17",
+    "type": "Media",
+    "title": "ASHE conference urges humanization of higher education",
+    "summary": "Media mention in Diverse: Issues in Higher Education."
+  }
+]

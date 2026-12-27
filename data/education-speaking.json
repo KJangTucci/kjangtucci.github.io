@@ -1,0 +1,337 @@
+{
+  "courses": [
+    {
+      "title": "General Business 110: Personal and Professional Foundations in Business",
+      "role": "Co-Instructor of Record",
+      "institution": "Wisconsin School of Business, UW–Madison",
+      "date": "Fall 2026"
+    },
+    {
+      "title": "Educational Policy Studies 202: Careers in Education",
+      "role": "Instructor of Record",
+      "institution": "Department of Educational Policy Studies, UW–Madison",
+      "date": "Fall 2024, Fall 2025, Summer 2026"
+    },
+    {
+      "title": "Educational Policy Studies 412: History of American Education",
+      "role": "Co-Instructor of Record",
+      "institution": "Department of Educational Policy Studies, UW–Madison",
+      "date": "Summer 2025"
+    },
+    {
+      "title": "International Studies 523: Culture and Global Workplace",
+      "role": "Teaching Assistant",
+      "institution": "College of Letters & Science, UW–Madison",
+      "date": "Summer 2025, Summer 2026"
+    },
+    {
+      "title": "Human Resource Development in Practice",
+      "role": "Teaching Assistant",
+      "institution": "Department of Education, Yonsei University",
+      "date": "Spring and Fall 2019"
+    },
+    {
+      "title": "English A1, A2, B1, B2, & C1",
+      "role": "Instructor",
+      "institution": "Linguatec Cuernavaca, Mexico",
+      "date": "Spring 2016"
+    },
+    {
+      "title": "Grades 1–3 Reading Intervention Afterschool Program",
+      "role": "Instructor",
+      "institution": "Deokeun Elementary School, South Korea",
+      "date": "2012–2013"
+    }
+  ],
+  "workshops": [
+    {
+      "id": "map-network",
+      "title": "Map Your Network and Cultural Assets",
+      "role": "Co-facilitator · undergraduate workshops",
+      "cofacilitators": "Nidia Bañuelos, Ross Benbow, Claudia Triana",
+      "sessions": [
+        [
+          "February 2025",
+          "LEED Scholars Program, College of Engineering, UW–Madison"
+        ],
+        [
+          "January 2025",
+          "Intern Professional Development Series, CRWT, UW–Madison"
+        ]
+      ]
+    },
+    {
+      "id": "ai-educators",
+      "title": "A Non-Technical and Critical Introduction to Artificial Intelligence for College Educators",
+      "role": "Instructor · professional development workshops",
+      "sessions": [
+        [
+          "January 2025",
+          "Instructor Professional Development, Educational Policy Studies, UW–Madison"
+        ],
+        [
+          "November 2024",
+          "49th Annual Conference of ASHE"
+        ],
+        [
+          "May 2024",
+          "Artificial Intelligence & Career Services Working Group, UW–Madison"
+        ]
+      ]
+    },
+    {
+      "id": "mgri-qualtrics",
+      "title": "A Guide to Implementing Multiple Generator Random Interpreter (MGRI) in Qualtrics",
+      "role": "Instructor · research methods workshops",
+      "sessions": [
+        [
+          "March 2024",
+          "ASHE Research Methods Workshop Series"
+        ],
+        [
+          "August 2023",
+          "American Sociological Association Conference"
+        ]
+      ],
+      "url": "https://ncaproject.github.io/MGRIToolkit/"
+    },
+    {
+      "id": "asset-based-career",
+      "title": "Using Asset-Based Frameworks to Support Students’ Career Development",
+      "role": "Co-facilitator · professional development workshops",
+      "cofacilitators": "Nidia Bañuelos, Ross Benbow",
+      "sessions": [
+        [
+          "September 2025",
+          "Wisconsin Career Development Association"
+        ],
+        [
+          "October 2022",
+          "Career Service Professionals Group, New York University"
+        ],
+        [
+          "July 2022",
+          "AAC&U Institute on Engaged and Integrative Learning"
+        ]
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "year": 2025,
+      "title": "Job market as theater: Computer science and engineering students’ self-presentation on LinkedIn",
+      "venue": "2025 Center for Research on College-Workforce Transitions Conference, Madison, WI",
+      "authors": "Jang-Tucci, K.",
+      "topic": "Career development",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2024,
+      "title": "A critical approach to career education in the neoliberal era: A case of resume writing education in college settings",
+      "venue": "Futuring the University, Justus Liebig University Giessen, Germany",
+      "authors": "Jang-Tucci, K.",
+      "topic": "Career development",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2024,
+      "title": "The emerging usage of artificial intelligence in hiring practices: Implications for equity in college education",
+      "venue": "49th ASHE Annual Conference, Minneapolis, MN",
+      "authors": "Jang-Tucci, K.",
+      "topic": "AI and education",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2024,
+      "title": "The overlooked shades of artificial intelligence and their implications for higher education",
+      "venue": "Futuring the University, Justus Liebig University Giessen, Germany",
+      "authors": "Jang-Tucci, K.",
+      "topic": "AI and education",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2024,
+      "title": "The longitudinal effects of college internships on postgraduate career outcomes",
+      "venue": "49th ASHE Annual Conference, Minneapolis, MN",
+      "authors": "Jang-Tucci, K. & Thompson, M.",
+      "topic": "Work-based learning",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2022,
+      "title": "Unpaid internships at Minority-Serving Institutions: Exploring individual and institutional effects on internship compensation",
+      "venue": "47th ASHE Annual Conference, Las Vegas, NV",
+      "authors": "Jang-Tucci, K. & Hora, M. T.",
+      "topic": "Work-based learning",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2023,
+      "title": "Learning of quiet injustice at workplace: A hermeneutic phenomenological approach on college interns’ experiences of injustice",
+      "venue": "Midwest Sociology of Education Conference, Madison, WI",
+      "authors": "Jang-Tucci, K.",
+      "topic": "Work-based learning",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2023,
+      "title": "‘Learning’ injustice at work as a college intern",
+      "venue": "AERA Annual Meeting, Chicago, IL",
+      "authors": "Jang-Tucci, K.",
+      "topic": "Work-based learning",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2024,
+      "title": "Investigating the relationship between dominant & non-dominant cultural capital in higher ed: A quantitative study",
+      "venue": "American Sociological Association Annual Conference, Montreal, QC",
+      "authors": "Bañuelos, N. & Jang-Tucci, K.",
+      "topic": "Equity and opportunity",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2024,
+      "title": "Forming science identity in personal networks: A quantitative study of social support for Latine students",
+      "venue": "AERA Annual Meeting, Philadelphia, PA",
+      "authors": "Jang-Tucci, K. & Benbow, R.",
+      "topic": "Equity and opportunity",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2023,
+      "title": "Combining community cultural wealth with social network analysis to understand students’ college-to-career transition",
+      "venue": "AERA Annual Meeting, Chicago, IL",
+      "authors": "Bañuelos, N., Jang-Tucci, K. & Benbow, R. J.",
+      "topic": "Equity and opportunity",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2022,
+      "title": "Investigating Latina/o community cultural wealth, social network capital, and academic/career development: A quantitative study",
+      "venue": "47th ASHE Annual Conference, Las Vegas, NV",
+      "authors": "Bañuelos, N., Jang-Tucci, K. & Benbow, R. J.",
+      "topic": "Equity and opportunity",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2022,
+      "title": "Harnessing students’ networks and cultural assets for STEM success",
+      "venue": "LSMRCE Conference, Schaumburg, IL",
+      "authors": "Bañuelos, N., Benbow, R. J. & Jang-Tucci, K.",
+      "topic": "Equity and opportunity",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2023,
+      "title": "Combining community cultural wealth and social network analysis: Developing new methods for measuring students’ assets",
+      "venue": "AERA Annual Meeting, Chicago, IL",
+      "authors": "Jang-Tucci, K., Bañuelos, N. & Benbow, R. J.",
+      "topic": "Research methods",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2023,
+      "title": "The value of work-related experiential activities during college: Comparing traditional versus post-traditional students",
+      "venue": "AERA Annual Meeting, Chicago, IL",
+      "authors": "Jang-Tucci, K., McCarthy, A. & Kim, H.",
+      "topic": "Work-based learning",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2022,
+      "title": "Do college internships matter for older adult students? Preliminary findings from the internship survey",
+      "venue": "AAACE Conference, Milwaukee, WI",
+      "authors": "Jang-Tucci, K.",
+      "topic": "Work-based learning",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2020,
+      "title": "Developmental networks of multicultural Koreans in the early career stage",
+      "venue": "Adult and Continuing Education of Korea Annual Conference (online)",
+      "authors": "Jang, K., Lee, J., Cho, H. & Chang, W.",
+      "topic": "Career development",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2019,
+      "title": "Korean self-initiated expatriates’ developmental networks in Vietnam: Network and functions, and career growth opportunity",
+      "venue": "18th International Asian Conference of the Academy of Human Resource Development, Hanoi, Vietnam",
+      "authors": "Oh, S. & Jang, K.",
+      "topic": "Career development",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2019,
+      "title": "Self-initiated expatriates’ experience and adjustment: How they adjust better to work in Vietnam?",
+      "venue": "University Forum for Human Resource Development, Nottingham, UK",
+      "authors": "Oh, S. & Jang, K.",
+      "topic": "Career development",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2019,
+      "title": "Job socialization of independent workers: A qualitative study of independent corporate instructors in South Korea",
+      "venue": "AHRD International Research Conference in the Americas, Louisville, KY",
+      "authors": "Lee, S., Lee, H., Jang, K. & Lee, S.",
+      "topic": "Workplace learning",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2018,
+      "title": "International assignments and developmental networks: A South Korean case",
+      "venue": "AAACE Conference, Myrtle Beach, SC",
+      "authors": "Jang, K.",
+      "topic": "Career development",
+      "type": "Conference presentation",
+      "date": ""
+    },
+    {
+      "year": 2025,
+      "title": "ASHE 2025 Discussant & Chair Webinar",
+      "venue": "Association for the Study of Higher Education (online)",
+      "authors": "Invited panelist",
+      "topic": "Research methods",
+      "type": "Invited talk & panel",
+      "date": "2025-10"
+    },
+    {
+      "year": 2025,
+      "title": "Supporting college students' job search amid uncertainties",
+      "venue": "50th ASHE Annual Conference, Denver, CO",
+      "authors": "Organizer & moderator",
+      "topic": "Career development",
+      "type": "Symposium",
+      "date": "2025-11"
+    },
+    {
+      "year": 2024,
+      "title": "Socially just education for college to workforce transitions: Challenges and possibilities",
+      "venue": "49th ASHE Annual Conference, Minneapolis, MN",
+      "authors": "Organizer",
+      "topic": "Equity and opportunity",
+      "type": "Symposium",
+      "date": "2024-11"
+    }
+  ]
+}

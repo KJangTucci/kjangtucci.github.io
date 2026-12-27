@@ -1,0 +1,21 @@
+[
+  {
+    "id": "mgri-toolkit",
+    "title": "MGRI Toolkit",
+    "subtitle": "A step-by-step guide for implementing the Multiple Generator Random Interpreter (MGRI) in online surveys",
+    "type": "Research methods handbook",
+    "summary": "A free, hands-on guide to building a personal network survey with the Multiple Generator Random Interpreter (MGRI) method in Qualtrics and cleaning the resulting data in R.",
+    "features": [
+      "Step-by-step Qualtrics instructions for survey blocks, name generators, name interpreters, random name sampling, and network density questions",
+      "A screenshot tour of a complete sample survey and a tip for preventing duplicate names",
+      "An R script and walkthrough for cleaning the exported survey data"
+    ],
+    "updated": "First published July 2023 · Updated February 2026",
+    "url": "https://ncaproject.github.io/MGRIToolkit/",
+    "urlLabel": "Open the MGRI Toolkit",
+    "tags": ["Social network analysis", "Survey design", "Qualtrics", "R"],
+    "project": "mgri",
+    "publications": ["mgri-toolkit", "mgri-support-networks", "sage-mgri-video"],
+    "workshops": ["mgri-qualtrics"]
+  }
+]

@@ -1,6 +1,6 @@
 # Maintaining the website
 
-How Jin Jang-Tucci’s personal website is built, published, and updated. The live site is **https://kjangtucci.github.io/website/**, published from the `KJangTucci/website` repository. (The README is intentionally empty.)
+How Jin Jang-Tucci’s personal website is built, published, and updated. The live site is **https://kjangtucci.github.io/**, published from the `KJangTucci/kjangtucci.github.io` repository. (The README is intentionally empty.)
 
 ## Preview locally
 
